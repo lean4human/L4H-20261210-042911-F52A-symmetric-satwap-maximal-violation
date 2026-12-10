@@ -9,5 +9,39 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-042911-F52A-symmetric-satwap-maximal-violation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $d\\ge 2$ be an integer. Each party has local space $\\mathbb{C}^d$ and uses the same projective measurements from Eq. (26), with settings $0,1$ and outcomes $a\\in\\{0,\\ldots,d-1\\}$.\n\n$$\nM_{a|0}=|a\\rangle\\langle a|,\\qquad M_{a|1}=U|a\\rangle\\langle a|U^\\dagger,\\qquad\nU=TW,\\qquad T=\\operatorname{diag}(-1,1,\\ldots,1),\\qquad\nW_{ij}=\\frac{1}{d\\sin((i-j-\\tfrac12)\\pi/d)}.\n$$\n\nFor $\\psi\\in\\mathbb{C}^d\\otimes\\mathbb{C}^d$ and $\\omega^t=\\exp(2\\pi i t/d)$ for real $t$, define the Born probabilities and the negative-power correlators by\n\n$$\nP_\\psi(a,b|x,y)=\\langle\\psi|(M_{a|x}\\otimes M_{b|y})|\\psi\\rangle,\\qquad\nC_{xy}^{(k)}=\\sum_{a,b=0}^{d-1}\\omega^{-k(a+b)}P_\\psi(a,b|x,y).\n$$\n\nThe symmetric SATWAP expression in Eq. (29) is\n\n$$\n\\widetilde I_d(\\psi)=\\sum_{k=1}^{d-1}\\Big[\n\\omega^{-2k}\\big(a_k C_{00}^{(k)}+\\overline{a_k}C_{01}^{(k)}+\\overline{a_k}C_{10}^{(k)}\\big)\n+\\omega^{-3k}a_k C_{11}^{(k)}\\Big],\\qquad\na_k=\\frac{1-i}{2}\\omega^{k/4}.\n$$\n\nProve that for every such $d$ there exists a pure state vector $\\psi\\in\\mathbb{C}^d\\otimes\\mathbb{C}^d$ that simultaneously satisfies\n\n$$\n\\|\\psi\\|=1,\\qquad S\\psi=\\psi,\\qquad\n\\operatorname{Tr}_B(|\\psi\\rangle\\langle\\psi|)=I_d/d,\\qquad\n\\widetilde I_d(\\psi)=2(d-1).\n$$\n\nHere $S$ exchanges the tensor factors and $I_d$ is the identity operator on $\\mathbb{C}^d$.",
+          "title": "Hsu et al.’s maximal-violation conjecture for symmetric Salavrakos–Augusiak–Tura–Wittek–Acín–Pironio inequalities",
+          "value": "The attainment statement extends the range reported by Hsu et al. to every local dimension. With the cited upper bound and self-testing results, it gives a symmetric maximizing strategy at the minimal local dimension for the two-setting SATWAP family."
+        },
+        "zh": {
+          "statement": "设 $d\\ge 2$ 为整数。双方的局部空间均为 $\\mathbb{C}^d$，并使用式 (26) 给定的同一组投影测量，设置为 $0,1$，结果为 $a\\in\\{0,\\ldots,d-1\\}$。\n\n$$\nM_{a|0}=|a\\rangle\\langle a|,\\qquad M_{a|1}=U|a\\rangle\\langle a|U^\\dagger,\\qquad\nU=TW,\\qquad T=\\operatorname{diag}(-1,1,\\ldots,1),\\qquad\nW_{ij}=\\frac{1}{d\\sin((i-j-\\tfrac12)\\pi/d)}.\n$$\n\n对 $\\psi\\in\\mathbb{C}^d\\otimes\\mathbb{C}^d$，记 $\\omega^t=\\exp(2\\pi i t/d)$（$t$ 为实数），并定义玻恩概率和负指数关联量\n\n$$\nP_\\psi(a,b|x,y)=\\langle\\psi|(M_{a|x}\\otimes M_{b|y})|\\psi\\rangle,\\qquad\nC_{xy}^{(k)}=\\sum_{a,b=0}^{d-1}\\omega^{-k(a+b)}P_\\psi(a,b|x,y).\n$$\n\n式 (29) 的对称 SATWAP 表达式为\n\n$$\n\\widetilde I_d(\\psi)=\\sum_{k=1}^{d-1}\\Big[\n\\omega^{-2k}\\big(a_k C_{00}^{(k)}+\\overline{a_k}C_{01}^{(k)}+\\overline{a_k}C_{10}^{(k)}\\big)\n+\\omega^{-3k}a_k C_{11}^{(k)}\\Big],\\qquad\na_k=\\frac{1-i}{2}\\omega^{k/4}.\n$$\n\n证明对每个这样的 $d$，都存在一个纯态向量 $\\psi\\in\\mathbb{C}^d\\otimes\\mathbb{C}^d$，同时满足\n\n$$\n\\|\\psi\\|=1,\\qquad S\\psi=\\psi,\\qquad\n\\operatorname{Tr}_B(|\\psi\\rangle\\langle\\psi|)=I_d/d,\\qquad\n\\widetilde I_d(\\psi)=2(d-1).\n$$\n\n其中 $S$ 交换两个张量因子，$I_d$ 是 $\\mathbb{C}^d$ 上的恒等算子。",
+          "title": "Hsu 等人的对称 Salavrakos–Augusiak–Tura–Wittek–Acín–Pironio 不等式最大违背猜想",
+          "value": "取等命题把 Hsu 等人报告的数值范围推广到所有局部维数。结合论文所引的量子上界和自检验结果，可知两个测量设置的 SATWAP 族在最小局部维数上存在对称的最优策略。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hsin-Yu Hsu",
+          "Gelo Noel M. Tabia",
+          "Kai-Siang Chen",
+          "Mu-En Liu",
+          "Tamás Vértesi",
+          "Nicolas Brunner",
+          "Yeong-Cherng Liang"
+        ],
+        "locator": "§IV.B, p. 6, Eqs. (26a)–(26b), (28) and (29), and p. 7, opening paragraph following Eq. (29), ending “Moreover, we conjecture that this holds true for any higher d as well.” Printed and PDF pagination coincide.",
+        "path": "README.md",
+        "prior_credit": "Hsu et al. specify the symmetric measurements and relabelled functional and report numerical attainment through d = 100. They cite Salavrakos et al. [27] for the quantum upper bound and Sarkar et al. [76] for self-testing. The pinned TrureTuring declaration proves exact attainment with the fixed measurements, norm one, vector swap symmetry and the maximally mixed reduction in every local dimension d ≥ 2.",
+        "revision": "7a46d4efc019b40df1438521b3bfde626b3e75d4",
+        "sha256": "cc8be9c319ecc9be31d0b053ac44b3e0bd48204b56b6bba72b0d0c42b00cce6f"
+      },
+      "state": "preparing",
+      "target_digest": "085cae1f7332fc4e94caa285371f2d34dc98698ca9b8503650e459511dbf23ce"
+    }
+  }
 }
