@@ -24,6 +24,30 @@
           "value": "取等命题把 Hsu 等人报告的数值范围推广到所有局部维数。结合论文所引的量子上界和自检验结果，可知两个测量设置的 SATWAP 族在最小局部维数上存在对称的最优策略。"
         }
       },
+      "review": {
+        "boundary_cases": "The least admitted dimension is two. The harmonic index then has just one value and both setting branches and all four outcome pairs are present.",
+        "correspondence": {
+          "conclusion": "There is one norm-one pure-state vector per dimension that is fixed by swap, has reduced operator I_d/d and attains exactly 2(d − 1) for the Bell expression.",
+          "correspondence": "The finite setting map sends Eq. (29) labels 1 and 2 to target indices 0 and 1. Target.lean implements the Born form and phase sum literally and writes the right partial trace as A A dagger.",
+          "definitions": "Eqs. (26) and (28)–(29) fix the TW matrix, projectors, phases, correlators and Bell expression. Eq. (4) supplies the Born rule and Definition 3 with Eq. (14) describes the strategy symmetry.",
+          "hypotheses": "Both parties have local space C^d with the same fixed two-setting measurement family. The quantifier covers each integer d at least two and uses d outcomes per setting.",
+          "reviewer": "site-review-fPMX6Ck5tFo-mdX6Cy5yu1daCi0x_LTBpzhvBhdQyAY",
+          "scope": "This is the fixed-measurement attainment reading registered by the dossier. The vector swap condition implies the paper’s density-level symmetry. The quantum upper bound and minimal-dimension inference use the paper’s cited literature.",
+          "source_statement": "Section IV.B of arXiv:2601.02893v4, pp. 6–7, extends the reported attainment through d = 100 by the Eq. (26) measurements and a symmetric maximally entangled two-qudit state to higher d."
+        },
+        "dependencies": "Target.lean imports Mathlib for complex Hilbert spaces, matrices and their finite sums. The paper supplies unitarity in Appendix B.1(a) and cites [27] and [76] for the quantum bound and self-testing.",
+        "domains": "Natural d at least two, two Fin 2 settings, two Fin d outcomes, real exponents and vectors in a complex Euclidean space indexed by Fin d × Fin d.",
+        "evidence": {
+          "audit_sha256": "05b5527c58d373721407fb5e9ec15474f9654422d272c850b0e5e9ef5a4ebe2b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "21d873bc3db4d6bf8384701145f7a3f899ad176a70a18e9091a117806d782938"
+        },
+        "nonvacuity": "Every dimension at least two meets the antecedent. The tensor space has dimension d squared, and the conjunction forces a norm-one witness and an exact value.",
+        "preparer": "site-publication-7a46d4efc019b40df1438521b3bfde626b3e75d4",
+        "reviewer": "site-review-fPMX6Ck5tFo-mdX6Cy5yu1daCi0x_LTBpzhvBhdQyAY",
+        "source_sha256": "cc8be9c319ecc9be31d0b053ac44b3e0bd48204b56b6bba72b0d0c42b00cce6f",
+        "target_digest": "085cae1f7332fc4e94caa285371f2d34dc98698ca9b8503650e459511dbf23ce"
+      },
       "source": {
         "authors": [
           "Hsin-Yu Hsu",
@@ -40,7 +64,7 @@
         "revision": "7a46d4efc019b40df1438521b3bfde626b3e75d4",
         "sha256": "cc8be9c319ecc9be31d0b053ac44b3e0bd48204b56b6bba72b0d0c42b00cce6f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "085cae1f7332fc4e94caa285371f2d34dc98698ca9b8503650e459511dbf23ce"
     }
   }
