@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least included dimension is two. The domain also includes all dimensions above the reported numerical range.",
+      "clause": "dimension-and-common-witness",
+      "conclusion": "The existential supplies one pure state vector for all four conjuncts in the displayed condition.",
+      "definitions": "The product of two Fin d indices labels the standard tensor basis of the two local complex spaces.",
+      "dependencies": "The finite Euclidean space carries the ordinary complex Hilbert norm used to normalize a pure state vector.",
+      "hypotheses": "The dimension threshold is the sole antecedent. Identical measurements are fixed by definition for both parties.",
+      "nonvacuity": "The antecedent holds at d = 2 and all larger natural numbers, so the obligations occur in every listed dimension.",
+      "quantifiers": "Every natural dimension d at least two is covered and the state may depend on d.",
+      "scope_and_credit": "The p. 6 numerical attainment and p. 7 conjecture of Hsu et al. are registered as the uniform attainment claim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The half-integral numerator of the sine argument cannot be a multiple of the positive integer d, including at d = 2.",
+      "clause": "fixed-identical-measurements",
+      "conclusion": "The two branches give respectively the single-entry basis projector and its conjugation by U on the left and U dagger on the right.",
+      "definitions": "The diagonal sign change multiplies W from the left. The sine has argument (i minus j minus one half) times pi over d.",
+      "dependencies": "Appendix B.1(a) proves U is unitary, which makes the rotated complete family projective as described in Eq. (26).",
+      "hypotheses": "The parties share the same computational and U-rotated projector families, using the zero-based ordered bases.",
+      "nonvacuity": "Both settings occur for each allowed dimension, and the projectors at each setting form a complete measurement.",
+      "quantifiers": "The two settings are indexed by Fin 2 and each outcome and each matrix row or column is indexed by Fin d.",
+      "scope_and_credit": "The matrices and their outcome convention come from Hsu et al., Eq. (26a)–(26b) and footnotes 3 and 4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero outcomes are included in the double sum, and integer phase powers may be read modulo d as in the paper.",
+      "clause": "phase-and-born-correlators",
+      "conclusion": "Putting both powers equal to minus k in Eq. (28) gives the exponent minus k times the sum of the two outcomes.",
+      "definitions": "The phase is the complex exponential evaluated at the indicated real exponent. The Born form pairs psi with the Kronecker operator applied to psi.",
+      "dependencies": "Eq. (4) gives the Born probabilities. The trace of the measurement against a pure-state projector equals the target inner product.",
+      "hypotheses": "The same normalized state appears in the Born evaluation and the target witness. The projector setting is chosen separately for each party.",
+      "nonvacuity": "At d = 2 the correlator has four outcome pairs and the positive-dimension condition keeps the phase denominator nonzero.",
+      "quantifiers": "The Born form is evaluated at both party settings and outcomes. The correlator sums over both full Fin d ranges.",
+      "scope_and_credit": "The real-exponent notation fixes the exponential convention used for the fractional coefficient of Eq. (29).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For d = 2 the interval contains exactly k = 1 and the two end settings still index different projectors.",
+      "clause": "bell-value-and-setting-map",
+      "conclusion": "The first, second and third terms share phase omega to minus 2k, with conjugates on both cross terms. The last phase is omega to minus 3k.",
+      "definitions": "Labels 1 and 2 in Eq. (29) correspond in order to settings 0 and 1 of Eq. (26), as the frozen assumptions specify.",
+      "dependencies": "Eq. (29) and footnote 4 fix the expression and use Eq. (26) after the paper’s simultaneous relabelling.",
+      "hypotheses": "Each correlator uses the common measurement family and the same psi. The exponent k over four is real division.",
+      "nonvacuity": "With d at least two the inclusive interval of harmonics is nonempty and the expression defines an actual complex number.",
+      "quantifiers": "Every k from one through d minus one contributes one term of the finite Bell expression.",
+      "scope_and_credit": "This is the Bell functional on the left of Eq. (29). The paper’s displayed local bound is background to the attainment question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The norm excludes the zero vector in every dimension. Swap is a well-defined involution on the two equal factors.",
+      "clause": "normalization-and-swap",
+      "conclusion": "A vector fixed by S gives the pure density operator fixed by conjugation with S as required by Definition 3.",
+      "definitions": "The Euclidean norm is the Hilbert norm and prodComm implements the swap of the two tensor indices in Eq. (14).",
+      "dependencies": "The target states vector symmetry explicitly. The paper’s general strategy definition expresses the symmetry of the density operator.",
+      "hypotheses": "The swap maps the space to itself because the two factor dimensions agree, and the vector has unit norm.",
+      "nonvacuity": "The vector with both indices zero gives an example satisfying normalization and swap in every allowed dimension.",
+      "quantifiers": "The norm condition and swap equality are simultaneous requirements on the single existential vector in every dimension.",
+      "scope_and_credit": "Vector swap invariance is the sufficient witness property fixed by the TrureTuring dossier for the paper’s symmetric pure strategy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At d = 2 the reduced operator is the two by two identity divided by two, and d is nonzero throughout the range.",
+      "clause": "maximally-mixed-reduction",
+      "conclusion": "The target equality uses the scalar one over d times the identity, which characterizes maximal entanglement for this normalized pure state.",
+      "definitions": "For A indexed by Alice’s row and Bob’s column, the entries of A A dagger sum A(i,b) times the conjugate of A(j,b) over Bob’s index.",
+      "dependencies": "The coefficient-matrix formula for the right partial trace identifies the frozen definition with the upstream reduced operator via ptrace2_pure.",
+      "hypotheses": "The source asks for a symmetric maximally entangled two-qudit state and the frozen problem specifies its pure-state form.",
+      "nonvacuity": "The normalized equal superposition of the computational diagonal pairs has this reduction and is fixed by swap for every allowed d.",
+      "quantifiers": "The reduction is taken on the same witness as the swap condition and the Bell equality in every dimension.",
+      "scope_and_credit": "The maximally entangled witness is the one discussed at the end of p. 6. TrureTuring supplies the exact uniform witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The required value starts at two for d = 2. The finite numerical range through 100 gives context to the uniform claim.",
+      "clause": "exact-attainment",
+      "conclusion": "The proposition asks for exact equality to the cited quantum value 2(d − 1). The solution is a proof of this existential attainment.",
+      "definitions": "The right-hand side is twice dimension minus two, interpreted as a real scalar embedded in the complex codomain.",
+      "dependencies": "The attainment statement can be read directly. The cited results [27] and [76] supply the separate upper bound and self-testing context.",
+      "hypotheses": "The equality concerns precisely the common Eq. (26) measurement family evaluated with the signed phases of Eq. (29).",
+      "nonvacuity": "At every allowed d the target requires a witness of norm one and positive attained value, with no extra hypothesis on d.",
+      "quantifiers": "For each dimension at least two the SATWAP equality is imposed on the witness already meeting the three state conditions.",
+      "scope_and_credit": "Hsu et al. report the finite numerical evidence and formulate the conjecture. The pinned TrureTuring result establishes exact attainment.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "21d873bc3db4d6bf8384701145f7a3f899ad176a70a18e9091a117806d782938",
+  "repository": "lean4human/L4H-20261210-042911-F52A-symmetric-satwap-maximal-violation",
+  "reviewer_operation": "site-review-fPMX6Ck5tFo-mdX6Cy5yu1daCi0x_LTBpzhvBhdQyAY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement is a uniform exact-attainment formulation of the authors’ numerical report on p. 6 and conjecture on p. 7. The reviewed clauses cover the quantifier and single witness, the common Eq. (26) projectors, the Born rule and the negative-power Eq. (28) correlators, all four terms of Eq. (29) with the correct setting map, and each of the norm, swap, reduced operator and exact value obligations. Appendix B.1(a) justifies the projective interpretation of TW. Definition 3 is satisfied by the registered swap-fixed vector. The cited upper bound and self-testing conclusions provide the paper’s interpretation of attainment at minimal dimension.",
+  "source_digest": "cc8be9c319ecc9be31d0b053ac44b3e0bd48204b56b6bba72b0d0c42b00cce6f",
+  "target_id": "proposition"
+}
